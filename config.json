@@ -45,7 +45,11 @@
     "notes": null,
     "mp_defense": "https://youtu.be/yjwWRUFX2Do",
     "auto_dodge": "https://youtu.be/K11QC51tOAQ",
-    "item_scheduler": "https://youtu.be/rM8re6fJ5Eg"
+    "item_scheduler": "https://youtu.be/rM8re6fJ5Eg",
+    "auto_snipe": null,
+    "auto_cancel_snipe": null,
+    "deliveries": null,
+    "map_village_switcher": null
   },
   "images": {
     "logo": "https://nexustw.com.br/images/logo-112.webp"
